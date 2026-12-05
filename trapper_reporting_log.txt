@@ -1,164 +1,165 @@
-2026-11-28 17:08:19,550 - INFO - Connecting to map hub
-2026-11-28 17:08:20,212 - INFO - Connection successful
-2026-11-28 17:08:20,212 - INFO - Connecting to object storage
-2026-11-28 17:09:11,872 - INFO - Downloading photos on the traps layer
-2026-11-28 17:09:21,573 - INFO - Downloading photos on the trap checks layer
-2026-11-28 17:09:39,988 - INFO - Downloading photos on the fisher layer
-2026-11-28 17:09:45,792 - INFO - Creating report
-2026-11-28 17:09:45,794 - INFO - Generating traps sheet
-2026-11-28 17:09:46,234 - INFO - Generating trap checks sheet
-2026-11-28 17:09:46,694 - INFO - Generating fisher sheet
-2026-11-28 17:09:47,047 - INFO - Uploading document to object storage
-2026-11-28 17:09:47,468 - INFO - Creating WILD report
-2026-11-28 17:09:47,881 - INFO - Getting info from TR0331T005_T005_1
-2026-11-28 17:09:49,694 - INFO - Getting info from TR0331T005_T005_2
-2026-11-28 17:09:50,657 - INFO - Getting info from TR0331T005_T005_3
-2026-11-28 17:09:51,627 - INFO - Getting info from TR0331T005_T005_4
-2026-11-28 17:09:52,563 - INFO - Getting info from TR0331T005_T005_5
-2026-11-28 17:09:53,510 - INFO - Getting info from TR0331T005_T005_6
-2026-11-28 17:09:54,456 - INFO - Getting info from TR0331T005_T005_7
-2026-11-28 17:09:55,414 - INFO - Getting info from TR0331T005_T005_8
-2026-11-28 17:09:56,385 - INFO - Getting info from TR0331T005_T005_9
-2026-11-28 17:09:57,319 - INFO - Getting info from TR0331T005_T005_10
-2026-11-28 17:09:58,290 - INFO - Getting info from TR0331T005_T005_11
-2026-11-28 17:09:59,239 - INFO - Getting info from TR0331T005_T005_12
-2026-11-28 17:10:00,191 - INFO - Getting info from TR0331T005_T005_13
-2026-11-28 17:10:01,191 - INFO - Getting info from TR0331T005_T005_14
-2026-11-28 17:10:02,260 - INFO - Getting info from TR0331T005_T005_18
-2026-11-28 17:10:03,227 - INFO - Getting info from TR0331T005_T005_15
-2026-11-28 17:10:04,192 - INFO - Getting info from TR0331T005_T005_16
-2026-11-28 17:10:05,500 - INFO - Getting info from TR0331T005_T005_17
-2026-11-28 17:10:06,544 - INFO - Getting info from TR0330T006_T006_1
-2026-11-28 17:10:07,598 - INFO - Getting info from TR0330T006_T006_2
-2026-11-28 17:10:08,622 - INFO - Getting info from TR0330T006_T006_3
-2026-11-28 17:10:09,599 - INFO - Getting info from TR0330T006_T006_4
-2026-11-28 17:10:10,585 - INFO - Getting info from TR0330T006_T006_5
-2026-11-28 17:10:11,627 - INFO - Getting info from TR0330T006_T006_6
-2026-11-28 17:10:12,596 - INFO - Getting info from TR0712T012_T012_1
-2026-11-28 17:10:13,654 - INFO - Getting info from TR0712T012_T012_2
-2026-11-28 17:10:14,680 - INFO - Getting info from TR0712T012_T012_3
-2026-11-28 17:10:15,666 - INFO - Getting info from TR0712T010_T010_1
-2026-11-28 17:10:16,638 - INFO - Getting info from TR0712T010_T010_2
-2026-11-28 17:10:17,608 - INFO - Getting info from TR0712T012_T012_4
-2026-11-28 17:10:17,683 - INFO - Getting info from TR0712T012_T012_5
-2026-11-28 17:10:17,753 - INFO - Getting info from TR0317T005_T005_1
-2026-11-28 17:10:17,822 - INFO - Getting info from TR0714T005_T005_1
-2026-11-28 17:10:18,929 - INFO - Getting info from TR0714T005_T005_2
-2026-11-28 17:10:20,084 - INFO - Getting info from TR0714T005_T005_3
-2026-11-28 17:10:21,240 - INFO - Getting info from TR0515T003_T003_1
-2026-11-28 17:10:22,432 - INFO - Getting info from TR0515T003_T003_2
-2026-11-28 17:10:23,747 - INFO - Getting info from TR0715T013_T013_1
-2026-11-28 17:10:24,871 - INFO - Getting info from TR0515T003_T003_3
-2026-11-28 17:10:24,943 - INFO - Getting info from TR0515T003_T003_4
-2026-11-28 17:10:25,012 - INFO - Getting info from TR0715T013_T013_2
-2026-11-28 17:10:25,081 - INFO - Getting info from TR0331T002_T002_1
-2026-11-28 17:10:25,161 - INFO - Getting info from TR0331T002_T002_2
-2026-11-28 17:10:25,250 - INFO - Getting info from TR0331T002_T002_3
-2026-11-28 17:10:25,319 - INFO - Getting info from TR0331T002_T002_4
-2026-11-28 17:10:25,388 - INFO - Getting info from TR0331T002_T002_5
-2026-11-28 17:10:25,462 - INFO - Getting info from TR0331T002_T002_6
-2026-11-28 17:10:25,529 - INFO - Getting info from TR0712T010_T010_3
-2026-11-28 17:10:26,577 - INFO - Getting info from TR0712T010_T010_4
-2026-11-28 17:10:27,550 - INFO - Getting info from TR0712T010_T010_5
-2026-11-28 17:10:28,600 - INFO - Getting info from TR0712T010_T010_6
-2026-11-28 17:10:29,598 - INFO - Getting info from TR0712T009_T009_1
-2026-11-28 17:10:30,563 - INFO - Getting info from TR0712T012_T012_6
-2026-11-28 17:10:31,562 - INFO - Getting info from TR0712T012_T012_7
-2026-11-28 17:10:32,515 - INFO - Getting info from TR0712T012_T012_8
-2026-11-28 17:10:33,513 - INFO - Getting info from TR0712T012_T012_9
-2026-11-28 17:10:33,585 - INFO - Getting info from TR0712T012_T012_10
-2026-11-28 17:10:34,549 - INFO - Getting info from TR0712T012_T012_11
-2026-11-28 17:10:35,518 - INFO - Getting info from TR0712T012_T012_12
-2026-11-28 17:10:36,566 - INFO - Getting info from TR0712T012_T012_13
-2026-11-28 17:10:37,525 - INFO - Getting info from TR0515T019_T019_1
-2026-11-28 17:10:37,608 - INFO - Getting info from TR0502T054_T054_1
-2026-11-28 17:10:37,678 - INFO - Getting info from TR0515T019_T019_2
-2026-11-28 17:10:37,751 - INFO - Getting info from TR0331T005_T005_19
-2026-11-28 17:10:38,703 - INFO - Getting info from TR0331T002_T002_7
-2026-11-28 17:10:38,778 - INFO - Getting info from TR0331T002_T002_8
-2026-11-28 17:10:38,842 - INFO - Getting info from TR0331T002_T002_9
-2026-11-28 17:10:38,909 - INFO - Getting info from TR0331T005_T005_20
-2026-11-28 17:10:39,004 - INFO - Getting info from TR0331T005_T005_21
-2026-11-28 17:10:39,086 - INFO - Getting info from TR0331T005_T005_22
-2026-11-28 17:10:40,076 - INFO - Getting info from TR0513T018_T018_1
-2026-11-28 17:10:40,153 - INFO - Getting info from TR0331T005_T005_23
-2026-11-28 17:10:41,085 - INFO - Getting info from TR0502T054_T054_2
-2026-11-28 17:10:41,161 - INFO - Getting info from TR0712T010_T010_7
-2026-11-28 17:10:42,630 - INFO - Getting info from TR0712T012_T012_14
-2026-11-28 17:10:43,667 - INFO - Getting info from TR0712T012_T012_15
-2026-11-28 17:10:44,660 - INFO - Getting info from TR0331T005_T005_24
-2026-11-28 17:10:44,732 - INFO - Getting info from TR0331T005_T005_25
-2026-11-28 17:10:45,679 - INFO - Getting info from TR0331T005_T005_26
-2026-11-28 17:10:46,633 - INFO - Getting info from TR0331T005_T005_27
-2026-11-28 17:10:47,658 - INFO - Getting info from TR0331T005_T005_28
-2026-11-28 17:10:48,643 - INFO - Getting info from TR0331T005_T005_29
-2026-11-28 17:10:49,579 - INFO - Getting info from TR0710T007_T007_1
-2026-11-28 17:10:50,519 - INFO - Getting info from TR0725T001_T001_1
-2026-11-28 17:10:50,600 - INFO - Getting info from TR0330T006_T006_7
-2026-11-28 17:10:51,577 - INFO - Getting info from TR0331T005_T005_30
-2026-11-28 17:10:51,648 - INFO - Getting info from TR0331T005_T005_31
-2026-11-28 17:10:51,723 - INFO - Getting info from UNKNOWN_NOWN_1
-2026-11-28 17:10:52,655 - INFO - Getting info from UNKNOWN_NOWN_2
-2026-11-28 17:10:53,566 - INFO - Getting info from TR0712T012_T012_16
-2026-11-28 17:10:54,578 - INFO - Getting info from TR0712T012_T012_17
-2026-11-28 17:10:55,551 - INFO - Getting info from TR0712T012_T012_18
-2026-11-28 17:10:56,545 - INFO - Getting info from TR0712T012_T012_19
-2026-11-28 17:10:56,621 - INFO - Getting info from TR0712T012_T012_20
-2026-11-28 17:10:57,603 - INFO - Getting info from TR0712T012_T012_21
-2026-11-28 17:10:58,602 - INFO - Getting info from TR0615T010_T010_1
-2026-11-28 17:11:00,158 - INFO - Getting info from TR0615T010_T010_2
-2026-11-28 17:11:01,231 - INFO - Getting info from TR0615T010_T010_3
-2026-11-28 17:11:02,222 - INFO - Getting info from TR0712T010_T010_8
-2026-11-28 17:11:03,192 - INFO - Getting info from TR0712T012_T012_22
-2026-11-28 17:11:04,259 - INFO - Getting info from TR0502T018_T018_1
-2026-11-28 17:11:05,346 - INFO - Getting info from TR0502T018_T018_2
-2026-11-28 17:11:06,709 - INFO - Getting info from TR0502T018_T018_3
-2026-11-28 17:11:07,840 - INFO - Getting info from TR0502T018_T018_4
-2026-11-28 17:11:08,889 - INFO - Getting info from TR0502T018_T018_5
-2026-11-28 17:11:09,964 - INFO - Getting info from TR0502T018_T018_6
-2026-11-28 17:11:11,107 - INFO - Getting info from TR0502T018_T018_7
-2026-11-28 17:11:12,192 - INFO - Getting info from TR0502T018_T018_8
-2026-11-28 17:11:13,280 - INFO - Getting info from TR0502T018_T018_9
-2026-11-28 17:11:14,389 - INFO - Getting info from TR0502T018_T018_10
-2026-11-28 17:11:15,480 - INFO - Getting info from TR0502T018_T018_11
-2026-11-28 17:11:16,630 - INFO - Getting info from TR0502T018_T018_12
-2026-11-28 17:11:17,748 - INFO - Getting info from TR0502T018_T018_13
-2026-11-28 17:11:19,385 - INFO - Getting info from TR0502T018_T018_14
-2026-11-28 17:11:20,540 - INFO - Getting info from TR0502T018_T018_15
-2026-11-28 17:11:21,709 - INFO - Getting info from UNKNOWN_NOWN_3
-2026-11-28 17:11:21,785 - INFO - Getting info from TR0502T005_T005_1
-2026-11-28 17:11:22,826 - INFO - Getting info from UNKNOWN_NOWN_4
-2026-11-28 17:11:23,775 - INFO - Getting info from TR0331T005_T005_32
-2026-11-28 17:11:23,854 - INFO - Getting info from TR0331T005_T005_33
-2026-11-28 17:11:23,931 - INFO - Getting info from TR0331T006_T006_1
-2026-11-28 17:11:24,000 - INFO - Getting info from TR0331T005_
-2026-11-28 17:11:24,945 - INFO - Getting info from TR0331T005_T005_34
-2026-11-28 17:11:25,021 - INFO - Working on trap year: 2023/24
-2026-11-28 17:11:25,021 - INFO - Creating report for TR0330T006
-2026-11-28 17:11:25,033 - INFO - Uploading document to object storage
-2026-11-28 17:11:25,247 - INFO - Creating report for TR0331T005
-2026-11-28 17:11:25,256 - INFO - Uploading document to object storage
-2026-11-28 17:11:25,488 - INFO - Creating report for TR0502T005
-2026-11-28 17:11:25,495 - INFO - Uploading document to object storage
-2026-11-28 17:11:25,716 - INFO - Creating report for TR0502T018
-2026-11-28 17:11:25,723 - INFO - Uploading document to object storage
-2026-11-28 17:11:25,917 - INFO - Creating report for TR0515T003
-2026-11-28 17:11:25,923 - INFO - Uploading document to object storage
-2026-11-28 17:11:26,133 - INFO - Creating report for TR0615T010
-2026-11-28 17:11:26,140 - INFO - Uploading document to object storage
-2026-11-28 17:11:26,421 - INFO - Creating report for TR0710T007
-2026-11-28 17:11:26,427 - INFO - Uploading document to object storage
-2026-11-28 17:11:26,632 - INFO - Creating report for TR0712T009
-2026-11-28 17:11:26,639 - INFO - Uploading document to object storage
-2026-11-28 17:11:26,840 - INFO - Creating report for TR0712T010
-2026-11-28 17:11:26,850 - INFO - Uploading document to object storage
-2026-11-28 17:11:27,085 - INFO - Creating report for TR0712T012
-2026-11-28 17:11:27,093 - INFO - Uploading document to object storage
-2026-11-28 17:11:27,291 - INFO - Creating report for TR0714T005
-2026-11-28 17:11:27,297 - INFO - Uploading document to object storage
-2026-11-28 17:11:27,498 - INFO - Creating report for TR0715T013
-2026-11-28 17:11:27,505 - INFO - Uploading document to object storage
-2026-11-28 17:11:27,703 - INFO - Creating report for UNKNOWN
-2026-11-28 17:11:27,710 - INFO - Uploading document to object storage
-2026-11-28 17:11:27,939 - INFO - Disconnecting from maphub
-2026-11-28 17:11:27,939 - INFO - Closing object storage connection
+2026-12-05 17:27:34,418 - INFO - Connecting to map hub
+2026-12-05 17:27:36,180 - INFO - Connection successful
+2026-12-05 17:27:36,180 - INFO - Connecting to object storage
+2026-12-05 17:28:04,580 - INFO - Downloading photos on the traps layer
+2026-12-05 17:28:22,755 - INFO - Downloading photos on the trap checks layer
+2026-12-05 17:29:04,252 - INFO - Downloading photos on the fisher layer
+2026-12-05 17:29:16,862 - INFO - Copying FISHER_OBSERVATION_IMAGE_20261128150238.jpg to object storage
+2026-12-05 17:29:17,765 - INFO - Creating report
+2026-12-05 17:29:17,767 - INFO - Generating traps sheet
+2026-12-05 17:29:18,756 - INFO - Generating trap checks sheet
+2026-12-05 17:29:19,607 - INFO - Generating fisher sheet
+2026-12-05 17:29:20,528 - INFO - Uploading document to object storage
+2026-12-05 17:29:20,627 - INFO - Creating WILD report
+2026-12-05 17:29:21,564 - INFO - Getting info from TR0331T005_T005_1
+2026-12-05 17:29:23,252 - INFO - Getting info from TR0331T005_T005_2
+2026-12-05 17:29:24,355 - INFO - Getting info from TR0331T005_T005_3
+2026-12-05 17:29:25,499 - INFO - Getting info from TR0331T005_T005_4
+2026-12-05 17:29:26,899 - INFO - Getting info from TR0331T005_T005_5
+2026-12-05 17:29:28,162 - INFO - Getting info from TR0331T005_T005_6
+2026-12-05 17:29:29,408 - INFO - Getting info from TR0331T005_T005_7
+2026-12-05 17:29:30,615 - INFO - Getting info from TR0331T005_T005_8
+2026-12-05 17:29:31,855 - INFO - Getting info from TR0331T005_T005_9
+2026-12-05 17:29:33,119 - INFO - Getting info from TR0331T005_T005_10
+2026-12-05 17:29:34,261 - INFO - Getting info from TR0331T005_T005_11
+2026-12-05 17:29:35,380 - INFO - Getting info from TR0331T005_T005_12
+2026-12-05 17:29:36,531 - INFO - Getting info from TR0331T005_T005_13
+2026-12-05 17:29:37,876 - INFO - Getting info from TR0331T005_T005_14
+2026-12-05 17:29:39,238 - INFO - Getting info from TR0331T005_T005_18
+2026-12-05 17:29:40,515 - INFO - Getting info from TR0331T005_T005_15
+2026-12-05 17:29:41,815 - INFO - Getting info from TR0331T005_T005_16
+2026-12-05 17:29:42,995 - INFO - Getting info from TR0331T005_T005_17
+2026-12-05 17:29:44,432 - INFO - Getting info from TR0330T006_T006_1
+2026-12-05 17:29:45,762 - INFO - Getting info from TR0330T006_T006_2
+2026-12-05 17:29:47,040 - INFO - Getting info from TR0330T006_T006_3
+2026-12-05 17:29:48,406 - INFO - Getting info from TR0330T006_T006_4
+2026-12-05 17:29:49,803 - INFO - Getting info from TR0330T006_T006_5
+2026-12-05 17:29:51,080 - INFO - Getting info from TR0330T006_T006_6
+2026-12-05 17:29:52,481 - INFO - Getting info from TR0712T012_T012_1
+2026-12-05 17:29:54,092 - INFO - Getting info from TR0712T012_T012_2
+2026-12-05 17:29:55,241 - INFO - Getting info from TR0712T012_T012_3
+2026-12-05 17:29:56,524 - INFO - Getting info from TR0712T010_T010_1
+2026-12-05 17:29:57,775 - INFO - Getting info from TR0712T010_T010_2
+2026-12-05 17:29:59,067 - INFO - Getting info from TR0712T012_T012_4
+2026-12-05 17:29:59,265 - INFO - Getting info from TR0712T012_T012_5
+2026-12-05 17:29:59,390 - INFO - Getting info from TR0317T005_T005_1
+2026-12-05 17:29:59,521 - INFO - Getting info from TR0714T005_T005_1
+2026-12-05 17:30:00,966 - INFO - Getting info from TR0714T005_T005_2
+2026-12-05 17:30:02,348 - INFO - Getting info from TR0714T005_T005_3
+2026-12-05 17:30:03,748 - INFO - Getting info from TR0515T003_T003_1
+2026-12-05 17:30:05,262 - INFO - Getting info from TR0515T003_T003_2
+2026-12-05 17:30:06,840 - INFO - Getting info from TR0715T013_T013_1
+2026-12-05 17:30:08,147 - INFO - Getting info from TR0515T003_T003_3
+2026-12-05 17:30:08,327 - INFO - Getting info from TR0515T003_T003_4
+2026-12-05 17:30:08,462 - INFO - Getting info from TR0715T013_T013_2
+2026-12-05 17:30:08,582 - INFO - Getting info from TR0331T002_T002_1
+2026-12-05 17:30:08,713 - INFO - Getting info from TR0331T002_T002_2
+2026-12-05 17:30:08,835 - INFO - Getting info from TR0331T002_T002_3
+2026-12-05 17:30:08,965 - INFO - Getting info from TR0331T002_T002_4
+2026-12-05 17:30:09,091 - INFO - Getting info from TR0331T002_T002_5
+2026-12-05 17:30:09,235 - INFO - Getting info from TR0331T002_T002_6
+2026-12-05 17:30:09,367 - INFO - Getting info from TR0712T010_T010_3
+2026-12-05 17:30:10,807 - INFO - Getting info from TR0712T010_T010_4
+2026-12-05 17:30:11,986 - INFO - Getting info from TR0712T010_T010_5
+2026-12-05 17:30:13,364 - INFO - Getting info from TR0712T010_T010_6
+2026-12-05 17:30:14,804 - INFO - Getting info from TR0712T009_T009_1
+2026-12-05 17:30:16,096 - INFO - Getting info from TR0712T012_T012_6
+2026-12-05 17:30:17,450 - INFO - Getting info from TR0712T012_T012_7
+2026-12-05 17:30:18,688 - INFO - Getting info from TR0712T012_T012_8
+2026-12-05 17:30:19,943 - INFO - Getting info from TR0712T012_T012_9
+2026-12-05 17:30:20,127 - INFO - Getting info from TR0712T012_T012_10
+2026-12-05 17:30:21,411 - INFO - Getting info from TR0712T012_T012_11
+2026-12-05 17:30:22,699 - INFO - Getting info from TR0712T012_T012_12
+2026-12-05 17:30:23,999 - INFO - Getting info from TR0712T012_T012_13
+2026-12-05 17:30:25,396 - INFO - Getting info from TR0515T019_T019_1
+2026-12-05 17:30:25,585 - INFO - Getting info from TR0502T054_T054_1
+2026-12-05 17:30:25,704 - INFO - Getting info from TR0515T019_T019_2
+2026-12-05 17:30:25,822 - INFO - Getting info from TR0331T005_T005_19
+2026-12-05 17:30:26,978 - INFO - Getting info from TR0331T002_T002_7
+2026-12-05 17:30:27,159 - INFO - Getting info from TR0331T002_T002_8
+2026-12-05 17:30:27,283 - INFO - Getting info from TR0331T002_T002_9
+2026-12-05 17:30:27,412 - INFO - Getting info from TR0331T005_T005_20
+2026-12-05 17:30:27,590 - INFO - Getting info from TR0331T005_T005_21
+2026-12-05 17:30:27,725 - INFO - Getting info from TR0331T005_T005_22
+2026-12-05 17:30:28,819 - INFO - Getting info from TR0513T018_T018_1
+2026-12-05 17:30:29,000 - INFO - Getting info from TR0331T005_T005_23
+2026-12-05 17:30:30,353 - INFO - Getting info from TR0502T054_T054_2
+2026-12-05 17:30:30,565 - INFO - Getting info from TR0712T010_T010_7
+2026-12-05 17:30:31,972 - INFO - Getting info from TR0712T012_T012_14
+2026-12-05 17:30:33,276 - INFO - Getting info from TR0712T012_T012_15
+2026-12-05 17:30:34,714 - INFO - Getting info from TR0331T005_T005_24
+2026-12-05 17:30:34,896 - INFO - Getting info from TR0331T005_T005_25
+2026-12-05 17:30:35,880 - INFO - Getting info from TR0331T005_T005_26
+2026-12-05 17:30:37,137 - INFO - Getting info from TR0331T005_T005_27
+2026-12-05 17:30:38,409 - INFO - Getting info from TR0331T005_T005_28
+2026-12-05 17:30:39,814 - INFO - Getting info from TR0331T005_T005_29
+2026-12-05 17:30:41,042 - INFO - Getting info from TR0710T007_T007_1
+2026-12-05 17:30:42,281 - INFO - Getting info from TR0725T001_T001_1
+2026-12-05 17:30:42,484 - INFO - Getting info from TR0330T006_T006_7
+2026-12-05 17:30:43,928 - INFO - Getting info from TR0331T005_T005_30
+2026-12-05 17:30:44,136 - INFO - Getting info from TR0331T005_T005_31
+2026-12-05 17:30:44,260 - INFO - Getting info from UNKNOWN_NOWN_1
+2026-12-05 17:30:45,374 - INFO - Getting info from UNKNOWN_NOWN_2
+2026-12-05 17:30:46,691 - INFO - Getting info from TR0712T012_T012_16
+2026-12-05 17:30:47,985 - INFO - Getting info from TR0712T012_T012_17
+2026-12-05 17:30:49,307 - INFO - Getting info from TR0712T012_T012_18
+2026-12-05 17:30:50,573 - INFO - Getting info from TR0712T012_T012_19
+2026-12-05 17:30:50,789 - INFO - Getting info from TR0712T012_T012_20
+2026-12-05 17:30:52,058 - INFO - Getting info from TR0712T012_T012_21
+2026-12-05 17:30:53,200 - INFO - Getting info from TR0615T010_T010_1
+2026-12-05 17:30:54,556 - INFO - Getting info from TR0615T010_T010_2
+2026-12-05 17:30:55,720 - INFO - Getting info from TR0615T010_T010_3
+2026-12-05 17:30:57,149 - INFO - Getting info from TR0712T010_T010_8
+2026-12-05 17:30:58,291 - INFO - Getting info from TR0712T012_T012_22
+2026-12-05 17:30:59,712 - INFO - Getting info from TR0502T018_T018_1
+2026-12-05 17:31:01,115 - INFO - Getting info from TR0502T018_T018_2
+2026-12-05 17:31:02,446 - INFO - Getting info from TR0502T018_T018_3
+2026-12-05 17:31:04,005 - INFO - Getting info from TR0502T018_T018_4
+2026-12-05 17:31:05,521 - INFO - Getting info from TR0502T018_T018_5
+2026-12-05 17:31:06,938 - INFO - Getting info from TR0502T018_T018_6
+2026-12-05 17:31:08,412 - INFO - Getting info from TR0502T018_T018_7
+2026-12-05 17:31:09,921 - INFO - Getting info from TR0502T018_T018_8
+2026-12-05 17:31:11,497 - INFO - Getting info from TR0502T018_T018_9
+2026-12-05 17:31:13,174 - INFO - Getting info from TR0502T018_T018_10
+2026-12-05 17:31:14,701 - INFO - Getting info from TR0502T018_T018_11
+2026-12-05 17:31:16,182 - INFO - Getting info from TR0502T018_T018_12
+2026-12-05 17:31:17,562 - INFO - Getting info from TR0502T018_T018_13
+2026-12-05 17:31:18,996 - INFO - Getting info from TR0502T018_T018_14
+2026-12-05 17:31:20,510 - INFO - Getting info from TR0502T018_T018_15
+2026-12-05 17:31:21,691 - INFO - Getting info from UNKNOWN_NOWN_3
+2026-12-05 17:31:21,878 - INFO - Getting info from TR0502T005_T005_1
+2026-12-05 17:31:23,210 - INFO - Getting info from UNKNOWN_NOWN_4
+2026-12-05 17:31:24,288 - INFO - Getting info from TR0331T005_T005_32
+2026-12-05 17:31:24,464 - INFO - Getting info from TR0331T005_T005_33
+2026-12-05 17:31:24,588 - INFO - Getting info from TR0331T006_T006_1
+2026-12-05 17:31:24,706 - INFO - Getting info from TR0331T005_
+2026-12-05 17:31:25,960 - INFO - Getting info from TR0331T005_T005_34
+2026-12-05 17:31:26,149 - INFO - Working on trap year: 2023/24
+2026-12-05 17:31:26,149 - INFO - Creating report for TR0330T006
+2026-12-05 17:31:26,156 - INFO - Uploading document to object storage
+2026-12-05 17:31:26,229 - INFO - Creating report for TR0331T005
+2026-12-05 17:31:26,235 - INFO - Uploading document to object storage
+2026-12-05 17:31:26,301 - INFO - Creating report for TR0502T005
+2026-12-05 17:31:26,306 - INFO - Uploading document to object storage
+2026-12-05 17:31:26,381 - INFO - Creating report for TR0502T018
+2026-12-05 17:31:26,386 - INFO - Uploading document to object storage
+2026-12-05 17:31:26,443 - INFO - Creating report for TR0515T003
+2026-12-05 17:31:26,448 - INFO - Uploading document to object storage
+2026-12-05 17:31:26,519 - INFO - Creating report for TR0615T010
+2026-12-05 17:31:26,525 - INFO - Uploading document to object storage
+2026-12-05 17:31:26,683 - INFO - Creating report for TR0710T007
+2026-12-05 17:31:26,688 - INFO - Uploading document to object storage
+2026-12-05 17:31:26,744 - INFO - Creating report for TR0712T009
+2026-12-05 17:31:26,748 - INFO - Uploading document to object storage
+2026-12-05 17:31:26,800 - INFO - Creating report for TR0712T010
+2026-12-05 17:31:26,806 - INFO - Uploading document to object storage
+2026-12-05 17:31:26,861 - INFO - Creating report for TR0712T012
+2026-12-05 17:31:26,866 - INFO - Uploading document to object storage
+2026-12-05 17:31:26,919 - INFO - Creating report for TR0714T005
+2026-12-05 17:31:26,927 - INFO - Uploading document to object storage
+2026-12-05 17:31:26,983 - INFO - Creating report for TR0715T013
+2026-12-05 17:31:26,988 - INFO - Uploading document to object storage
+2026-12-05 17:31:27,058 - INFO - Creating report for UNKNOWN
+2026-12-05 17:31:27,063 - INFO - Uploading document to object storage
+2026-12-05 17:31:27,135 - INFO - Disconnecting from maphub
+2026-12-05 17:31:27,135 - INFO - Closing object storage connection
