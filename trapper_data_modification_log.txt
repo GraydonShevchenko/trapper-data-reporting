@@ -1,12 +1,12 @@
-2026-12-23 15:39:23,630 - INFO - Connecting to map hub
-2026-12-23 15:39:26,228 - INFO - Connection successful
-2026-12-23 15:39:26,228 - INFO - Shifting any traps that indicated the coordinates should not be included
-2026-12-23 15:39:27,801 - INFO - Updating traps layer with most recent trap check status
-2026-12-23 15:39:54,133 - INFO - Renaming photos on the traps layer
-2026-12-23 15:40:11,818 - INFO - Renaming photos on the trap checks layer
-2026-12-23 15:40:50,414 - INFO - Renaming photos on the fisher layer
-2026-12-23 15:40:58,822 - INFO - Renaming IMG_3266.jpeg to fisher_kill site/fisher carcass_109_photo1.jpeg
-2026-12-23 15:40:59,396 - ERROR - There was an exception
+2026-12-24 15:33:45,576 - INFO - Connecting to map hub
+2026-12-24 15:33:46,852 - INFO - Connection successful
+2026-12-24 15:33:46,852 - INFO - Shifting any traps that indicated the coordinates should not be included
+2026-12-24 15:33:48,045 - INFO - Updating traps layer with most recent trap check status
+2026-12-24 15:34:07,336 - INFO - Renaming photos on the traps layer
+2026-12-24 15:34:20,653 - INFO - Renaming photos on the trap checks layer
+2026-12-24 15:34:49,510 - INFO - Renaming photos on the fisher layer
+2026-12-24 15:34:55,810 - INFO - Renaming IMG_3266.jpeg to fisher_kill site/fisher carcass_109_photo1.jpeg
+2026-12-24 15:34:56,220 - ERROR - There was an exception
 Traceback (most recent call last):
   File "/home/runner/work/trapper-data-reporting/trapper-data-reporting/trapper_data_collection/trapper_data_modification.py", line 20, in run_app
     traps.update_attachments()
@@ -15,4 +15,4 @@ Traceback (most recent call last):
   File "/home/runner/work/trapper-data-reporting/trapper-data-reporting/trapper_data_collection/trapper_data_modification.py", line 241, in rename_attachments
     os.rename(attach_file, new_attach_file)
 FileNotFoundError: [Errno 2] No such file or directory: '/tmp/IMG_3266.jpeg' -> '/tmp/fisher_kill site/fisher carcass_109_photo1.jpeg'
-2026-12-23 15:40:59,397 - INFO - Disconnecting from maphub
+2026-12-24 15:34:56,220 - INFO - Disconnecting from maphub
